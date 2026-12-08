@@ -19,7 +19,7 @@
 | [05](https://adventofcode.com/2026/day/5) | ★★ | 1 h | &nbsp; | [5 ms](./go/05-day/main.go) | [35 ms](./python/05-day/main.py) |
 | [06](https://adventofcode.com/2026/day/6) | ★★ | 2 h 45 min | &nbsp; | [40 ms](./go/06-day/main.go) (part 1) | |
 | [07](https://adventofcode.com/2026/day/7) | ★★ | 4 h 30 min | &nbsp; | [96 ms](./go/07-day/main.go) | |
-| [08](https://adventofcode.com/2026/day/8) | ★★ | 4 h 30 min | &nbsp; | [<1 ms](./go/08-day/main.go) | |
+| [08](https://adventofcode.com/2026/day/8) | ★★ | 4 h 30 min | &nbsp; | [<1 ms](./go/08-day/main.go) | [<1 ms](./python/08-day/) |
 | [09](https://adventofcode.com/2026/day/9) | | | &nbsp; | | |
 | [10](https://adventofcode.com/2026/day/10) | | | &nbsp; | | |
 | [11](https://adventofcode.com/2026/day/11) | | | &nbsp; | | |
