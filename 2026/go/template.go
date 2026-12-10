@@ -20,7 +20,7 @@ func main() {
 	fmt.Printf("Part 1: %d\n", solution1)
 	fmt.Printf("Part 2: %d\n", solution2)
 
-	fmt.Printf("\nTime: %d ms\n", elapsed.Milliseconds())
+	fmt.Printf("\nTime: %.3f ms\n", float64(elapsed.Microseconds())/float64(1000))
 }
 
 func parse() (input []int) { // TODO: Change output values
