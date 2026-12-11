@@ -4,7 +4,7 @@
 
 | Stars | Solve Time | &nbsp; | `Go` | `Python` |
 |:-:|:-:|:-:|:-:|:-:|
-| **18**/24★ *(75%)* | **16 h** | &nbsp;| **260.176 s** | **912 ms** |
+| **20**/24★ *(83%)* | **18 h 45 min** | &nbsp;| **260.392 s** | **912 ms** |
 
 ---
 
@@ -22,9 +22,11 @@
 | [08](https://adventofcode.com/2026/day/8) | ★★ | 4 h 30 min | &nbsp; | [<1 ms](./go/08-day/main.go) | [<1 ms](./python/08-day/main.py) |
 | [09](https://adventofcode.com/2026/day/9) | | | &nbsp; | | |
 | [10](https://adventofcode.com/2026/day/10) | ★★ | 3 h 30 min | &nbsp; | [260 s](./go/10-day/main.go) | |
-| [11](https://adventofcode.com/2026/day/11) | | | &nbsp; | | |
+| [11](https://adventofcode.com/2026/day/11) | ★★ | 2 h 45 min | &nbsp; | [216 ms](./go/11-day/main.go) | |
 | [12](https://adventofcode.com/2026/day/12) | | | &nbsp; | | |
 
-> Day 06: Part 2 was done by hand
+> Day 06: Part 2 was done by hand \
+> Day 10: Not cleaned \
+> Day 11: Not cleaned
 
 ![calendar 2026](./calendar-2026.png)
